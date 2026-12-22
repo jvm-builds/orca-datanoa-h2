@@ -1,0 +1,4 @@
+{
+  "h2Jar": "C:/path/to/h2-2.2.224.jar",
+  "java": "C:/path/to/jdk/bin/java.exe"
+}

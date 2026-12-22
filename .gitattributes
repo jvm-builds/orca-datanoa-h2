@@ -1,0 +1,3 @@
+# Keep LF everywhere: Datanoa pins h2-adapter.mjs by its SHA-256, so a CRLF checkout would need re-trust.
+* text=auto eol=lf
+*.jar binary
